@@ -1,30 +1,29 @@
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+# Susheel Gounder
 
-## नमस्ते 🙏, I'm Susheel Gounder
-## Full Stack Developer 👨‍💻
+I work on overload control: what a system does when more requests arrive than it can serve. Lately that
+means the routers in front of AI models, where one request can run for a minute and nobody knows its cost
+until it ends.
 
+## Start here
 
+**[shedbench](https://github.com/susheelg1197/shedbench)** tests load shedders and concurrency limiters
+under spikes, slowdowns and retries. It has the code, raw results and the predictions that failed.
 
-[![](https://img.shields.io/badge/LinkedIn-susheelg-blue)](https://in.linkedin.com/in/susheel-gounder-31b7b2115)
-[![](https://img.shields.io/badge/Gmail-susheelg1107%40gmail.com-red)](mailto:susheelg1107@gmail.com)
+## Merged work in this area
 
+- **go-concurrency-limits**: [an option to feed Gradient2 the average latency](https://github.com/platinummonkey/go-concurrency-limits/pull/274)
+  instead of the minimum, which can make it refuse healthy traffic. Released in v1.0.3.
+- **failsafe-go**: [release limiter and bulkhead permits after a panic](https://github.com/failsafe-go/failsafe-go/pull/153). Released in v0.9.9.
+- **Envoy Gateway**: [a local rate limit of 0 now rejects every request](https://github.com/envoyproxy/gateway/pull/11021);
+  [namespace label changes now take effect](https://github.com/envoyproxy/gateway/pull/10710).
+- **go-zero**: [keep the handler's status code when it flushes](https://github.com/zeromicro/go-zero/pull/5938).
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+## Under review
 
-```javascript
-const susheel = {
-    pronouns: "He" | "Him",
-    askMeAbout: ["app dev", "web dev", "tech"],
-    technologies:{
-        backEnd: ["golang", "nodejs", "python"],
-        fronEnd: ["vuejs"],
-        database: ["mongo","mySql","dynammoDb"],
-        devOps: ["AWS", "Nginx","docker"],
-        misc: ["kafka", "Socket.IO"]
-    },
-    architecture: ["Serverless Architecture", "microservices", "event-driven", "Single page applications"],
-}
-```
+- vLLM Router: [one test request at a time for a recovering worker](https://github.com/vllm-project/router/pull/764)
+- NVIDIA Dynamo: [the same idea for failed workers](https://github.com/ai-dynamo/dynamo/pull/21409)
+- Envoy: [simulations of a new overload controller](https://github.com/envoyproxy/envoy/pull/47989) (its author's work, not mine)
 
+I use an AI assistant for code, tests and drafts.
 
-
+MS in Computer Science, Syracuse University, 2024. [ORCID](https://orcid.org/0009-0003-6562-7189)
