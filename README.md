@@ -32,6 +32,4 @@ under spikes, slowdowns and retries. It has the code, raw results and the predic
 - Envoy: [simulations of a new overload controller](https://github.com/envoyproxy/envoy/pull/47989), merged in December 2026
   (its author's work, not mine)
 
-I use an AI assistant for code, tests and drafts.
-
 MS in Computer Science, Syracuse University, 2024. [ORCID](https://orcid.org/0009-0003-6562-7189)
