@@ -9,6 +9,11 @@ until it ends.
 **[shedbench](https://github.com/susheelg1197/shedbench)** tests load shedders and concurrency limiters
 under spikes, slowdowns and retries. It has the code, raw results and the predictions that failed.
 
+**[How much memory should vLLM keep free?](https://github.com/susheelg1197/shedbench/tree/main/vllm-kv-admission)**
+On one T4 GPU, with vLLM's default caching on, keeping 2% free during a burst gave 3.0% more tokens per second
+on long answers. On chat it gave 1.8%, too little to rule out zero. Forecasts were published before the results.
+You can try your own traffic without a GPU.
+
 ## Merged work in this area
 
 - **go-concurrency-limits**: [an option to feed Gradient2 the average latency](https://github.com/platinummonkey/go-concurrency-limits/pull/274)
