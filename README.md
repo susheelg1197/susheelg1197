@@ -15,7 +15,8 @@ under spikes, slowdowns and retries. It has the code, raw results and the predic
   instead of the minimum, which can make it refuse healthy traffic. Released in v1.0.3.
 - **failsafe-go**: [release limiter and bulkhead permits after a panic](https://github.com/failsafe-go/failsafe-go/pull/153). Released in v0.9.9.
 - **Envoy Gateway**: [a local rate limit of 0 now rejects every request](https://github.com/envoyproxy/gateway/pull/11021);
-  [namespace label changes now take effect](https://github.com/envoyproxy/gateway/pull/10710).
+  [namespace label changes now take effect](https://github.com/envoyproxy/gateway/pull/10710);
+  [a retry policy with only a maximum interval no longer stops config updates](https://github.com/envoyproxy/gateway/pull/11020).
 - **Apache Dubbo-Go**: [release the limiter slot when a handler panics](https://github.com/apache/dubbo-go/pull/3982);
   [keep response times under a millisecond in the adaptive limiter](https://github.com/apache/dubbo-go/pull/3984).
 - **go-zero**: [keep the handler's status code when it flushes](https://github.com/zeromicro/go-zero/pull/5938).
