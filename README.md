@@ -25,6 +25,7 @@ You can try your own traffic without a GPU.
 - **Apache Dubbo-Go**: [release the limiter slot when a handler panics](https://github.com/apache/dubbo-go/pull/3982);
   [keep response times under a millisecond in the adaptive limiter](https://github.com/apache/dubbo-go/pull/3984);
   [keep the graceful shutdown count right when a call panics](https://github.com/apache/dubbo-go/pull/4082).
+- **OpenSearch** (documentation): [the real range of its adaptive concurrency limits](https://github.com/opensearch-project/documentation-website/pull/13657).
 - **go-zero**: [keep the handler's status code when it flushes](https://github.com/zeromicro/go-zero/pull/5938).
 
 ## Under review
